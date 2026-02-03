@@ -1,0 +1,48 @@
+{
+  "name": "dio-token-pro",
+  "version": "1.0.0",
+  "description": "Token ERC-20 profissional com funcionalidades avançadas - Bootcamp DIO Blockchain",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "clean": "npx hardhat clean",
+    "test": "npx hardhat test",
+    "test:gas": "REPORT_GAS=true npx hardhat test",
+    "coverage": "npx hardhat coverage",
+    "node": "npx hardhat node",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.js --network sepolia",
+    "interact:local": "npx hardhat run scripts/interact.js --network localhost",
+    "interact:sepolia": "npx hardhat run scripts/interact.js --network sepolia",
+    "console:local": "npx hardhat console --network localhost",
+    "console:sepolia": "npx hardhat console --network sepolia",
+    "verify": "npx hardhat verify --network sepolia"
+  },
+  "keywords": [
+    "ethereum",
+    "solidity",
+    "erc20",
+    "token",
+    "blockchain",
+    "dio",
+    "hardhat",
+    "openzeppelin"
+  ],
+  "author": "Sérgio - Bootcamp DIO Blockchain",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/dio-token-pro.git"
+  }
+}
